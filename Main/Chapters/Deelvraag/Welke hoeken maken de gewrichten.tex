@@ -1,0 +1,74 @@
+\section{Welke hoeken maken de gewrichten?}
+
+Voor het ontwerpen van een ergonomisch verantwoorde loopfiets is het essentieel
+te bepalen welke gewrichtshoeken (arm, heup en knie) ideaal zijn voor kinderen 
+van 9-12 jaar. Uit de literatuur blijkt dat extreme hoeken tot verhoogde spierbelasting 
+en klachten kunnen leiden, terwijl een middengebied comfort en efficiëntie bevordert.
+Daarnaast kunnen de gewrichten gemodelleerd worden als een vierstangenmechanisme 
+(\autoref{fig:fourbar}), waarbij de hoekveranderingen in knie en heup sterk afhangen 
+van de zadelhoogte en de positie van de crank.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.35\linewidth]{Main/Chapters/Deelvraag/assets/fietshoek.png}
+  \caption{Rijder–fiets gemodelleerd als (vierstangen) mechanisme met segmenten 
+  \(L_1, L_2, L_3, L_4\) en hoek \(\gamma\) (knie). Overgenomen uit \textcite{liu2011}.}
+  \label{fig:fourbar}
+\end{figure}
+
+
+\subsection{Kniehoek}
+\textcite{savelberg2003} laten zien dat de zadelhoogte direct de kniehoek beïnvloedt
+(\autoref{fig:fietsschema}). Een kniehoek tussen de \SI{95}{\degree} en \SI{120}{\degree} 
+tijdens het fietsen wordt aanbevolen voor comfort en krachtontwikkeling. Dit sluit aan bij 
+andere ergonomische richtlijnen die stellen dat te kleine hoeken (\textless{} \SI{95}{\degree}) 
+leiden tot overbelasting van de quadriceps en te grote hoeken (\textgreater{} \SI{120}{\degree}) 
+tot verlies aan controle. De bereikbare beweging (ROM) is samengevat in \autoref{tab:rom}.
+
+\subsection{Heuphoek}
+De heuphoek wordt beïnvloed door de combinatie van zadelhoogte en stuurpositie.
+Volgens \textcite{priegoquesada2024} heeft een neutrale houding met een heuphoek 
+tussen de \SI{85}{\degree} en \SI{100}{\degree} de voorkeur bij recreatieve fietsers. 
+Te kleine hoeken verhogen de belasting op de onderrug, zoals ook zichtbaar is 
+in het fietsschema (\autoref{fig:fietsschema}).
+
+\subsection{Armhoek}
+De arm–romphoek is sterk afhankelijk van stuurhoogte en stuurafstand.
+\textcite{conceicao2022} tonen aan dat lagere sturen leiden tot grotere armhoeken 
+en hogere spieractivatie in de trapezius en deltoid. Voor een loopfiets, waar comfort 
+en stuurcontrole centraal staan, wordt daarom een arm–romphoek van ongeveer 
+\SIrange{80}{100}{\degree} aanbevolen. Dit komt overeen met de consensusrichtlijnen 
+voor recreatieve fietsers \parencite{priegoquesada2024}. Ook hier is de visuele relatie 
+met stuurhoogte weergegeven in \autoref{fig:fietsschema}.
+
+
+\begin{table}[htbp]
+\centering
+\caption{Bereik van beweging (ROM) van heup en knie \parencite{liu2011}.}
+\label{tab:rom}
+\begin{tabularx}{\linewidth}{|l|X|c|c|c|}
+\hline
+\textbf{Joints} & \textbf{ROM} & \textbf{Max angle (°)} & \textbf{Max range (°)} & \textbf{Comfortable range (°)} \\ \hline
+Hip  & forward, backward bending & +120 to --15 & 135 & +85 to +100 \\ \hline
+Knee & forward, backward swing   & 0 to --135   & 135 & --95 to --120 \\ \hline
+\end{tabularx}
+\end{table}
+
+
+
+
+\subsection{Conclusie}
+Samenvattend kan worden gesteld dat de ergonomisch verantwoorde hoeken zijn:
+\begin{itemize}
+    \item Kniehoek: \SIrange{95}{120}{\degree} \parencite{savelberg2003}
+    \item Heuphoek: \SIrange{85}{100}{\degree} \parencite{priegoquesada2024}
+    \item Arm–romphoek: \SIrange{80}{100}{\degree} \parencite{conceicao2022,priegoquesada2024}
+\end{itemize}
+Deze waarden dienen als uitgangspunt voor de verdere dimensionering van de loopfiets.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.65\linewidth]{Main/Chapters/Deelvraag/assets/fietsschema.png}
+  \caption{Fietsschema met aanduiding van \emph{seat height}, \emph{thigh} en \emph{shank}; 
+  gebruikt om knie-, heup- en armhoeken te definiëren \parencite{liu2011}.}
+  \label{fig:fietsschema}
+\end{figure}

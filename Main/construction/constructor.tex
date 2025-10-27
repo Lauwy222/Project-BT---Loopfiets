@@ -16,7 +16,9 @@
 \usepackage{subcaption}
 \usepackage{comment}
 \usepackage{pdfpages}
+\usepackage{float}
 \usepackage{pict2e}
+\usepackage{tabularx}
 \usepackage{xcolor}
 
 % \DeclareRobustCommand{\slashcirc}{{\mathpalette\doslashcirc\relax}}
@@ -97,19 +99,19 @@
 }
 
 \usepackage[
-    backend=biber,
-    backref=true,
-    backrefstyle=none,
-    sortcites=true,
-    sorting=none,
-    doi=false, % doi informatie wordt niet weergegeven
-    %uniquename=true,
-    %uniquelist=true,
-    maxcitenames=3,
-    %issn=false, werkt niet
-    language=american
+  style=apa,
+  backend=biber,
+  backref=true,
+  backrefstyle=none,
+  sortcites=true,
+  sorting=nyt,
+  doi=false,
+  maxcitenames=3,
+  language=american
 ]{biblatex}
-\addbibresource{information/Sources.bib}
+\DeclareLanguageMapping{dutch}{dutch-apa}
+\addbibresource{Main/construction/Sources.bib}
+
 \DefineBibliographyStrings{dutch}{
     backrefpage = {blz.},
     backrefpages = {blz.},
@@ -140,6 +142,10 @@
 \include{Main/construction/toc}
 \include{Main/construction/lof}
 
+\include{Main/Chapters/Introductie/Inleiding}
+\include{Main/Chapters/Introductie/Deelvragen}
+
+\include{Main/Chapters/Deelvraag/Welke hoeken maken de gewrichten}
 
 \include{Main/construction/glossary}
 \include{Main/construction/sources}
